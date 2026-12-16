@@ -1,5 +1,5 @@
 FROM debian:13
-ENV NZBHYDRA2_VER 9.4.0
+ENV NZBHYDRA2_VER 9.5.0
 ENV TZ=America/Los_Angeles
 RUN ln -snf /usr/share/zoneinfo/America/Los_Angeles /etc/localtime \
     && apt-get update \
